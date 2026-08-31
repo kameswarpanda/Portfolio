@@ -5,14 +5,32 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Your Name - Personal Portfolio</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo"><a href="#hero">Your Name</a></h1>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#social-proof">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
     <header id="hero">
         <div class="container">
-            <h1>Your Name</h1>
-            <p class="role">Your Current Role / Title</p>
-            <a href="#contact" class="btn">Get in Touch</a>
+            <div class="hero-content">
+                <p class="intro">Hello, I'm</p>
+                <h1>Your Name</h1>
+                <p class="role">A Passionate [Your Current Role / Title]</p>
+                <p class="tagline">Building innovative solutions with a focus on user experience and performance.</p>
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            </div>
         </div>
     </header>
 
@@ -26,69 +44,80 @@
             </div>
         </section>
 
-        <section id="projects" class="section-padding bg-light">
+        <section id="skills" class="section-padding bg-light">
+            <div class="container">
+                <h2>Skills & Expertise</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Frontend</h3>
+                        <ul>
+                            <li>HTML5, CSS3</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li>React.js, Vue.js</li>
+                            <li>Sass, Less</li>
+                            <li>Responsive Design</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Backend</h3>
+                        <ul>
+                            <li>Node.js, Express.js</li>
+                            <li>Python, Django, Flask</li>
+                            <li>Ruby on Rails</li>
+                            <li>RESTful APIs</li>
+                            <li>GraphQL</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Databases & Tools</h3>
+                        <ul>
+                            <li>SQL (PostgreSQL, MySQL)</li>
+                            <li>NoSQL (MongoDB, Redis)</li>
+                            <li>Git, GitHub, GitLab</li>
+                            <li>Docker, Kubernetes</li>
+                            <li>AWS, Google Cloud</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section-padding">
             <div class="container">
                 <h2>Project Showcase</h2>
                 <div class="project-grid">
                     <div class="project-item">
                         <h3>Project Title 1</h3>
                         <p>A brief description of Project 1, highlighting its purpose, your role, and the key technologies used (e.g., HTML, CSS, JavaScript). Focus on the problem it solved and the impact it had.</p>
-                        <a href="#" class="btn-small">View Case Study</a>
+                        <div class="project-links">
+                            <a href="#" class="btn-small">Live Demo</a>
+                            <a href="#" class="btn-small">GitHub Repo</a>
+                        </div>
                     </div>
                     <div class="project-item">
                         <h3>Project Title 2</h3>
                         <p>A brief description of Project 2, highlighting its purpose, your role, and the key technologies used (e.g., React, Node.js, MongoDB). Explain your contributions and the results achieved.</p>
-                        <a href="#" class="btn-small">View Case Study</a>
+                        <div class="project-links">
+                            <a href="#" class="btn-small">Live Demo</a>
+                            <a href="#" class="btn-small">GitHub Repo</a>
+                        </div>
                     </div>
                     <div class="project-item">
                         <h3>Project Title 3</h3>
                         <p>A brief description of Project 3, highlighting its purpose, your role, and the key technologies used (e.g., Python, Django, PostgreSQL). Discuss any challenges faced and how they were overcome.</p>
-                        <a href="#" class="btn-small">View Case Study</a>
+                        <div class="project-links">
+                            <a href="#" class="btn-small">Live Demo</a>
+                            <a href="#" class="btn-small">GitHub Repo</a>
+                        </div>
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="skills" class="section-padding">
-            <div class="container">
-                <h2>Skills and Tools</h2>
-                <div class="skills-list">
-                    <div>
-                        <h3>Programming Languages</h3>
-                        <ul>
-                            <li>JavaScript (ES6+)</li>
-                            <li>Python</li>
-                            <li>HTML5</li>
-                            <li>CSS3</li>
-                            <li>SQL</li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h3>Frameworks & Libraries</h3>
-                        <ul>
-                            <li>React.js</li>
-                            <li>Node.js / Express.js</li>
-                            <li>Django / Flask</li>
-                            <li>Bootstrap / Tailwind CSS</li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h3>Tools & Platforms</h3>
-                        <ul>
-                            <li>Git / GitHub</li>
-                            <li>Docker</li>
-                            <li>AWS / Google Cloud</li>
-                            <li>VS Code</li>
-                            <li>Jira / Trello</li>
-                        </ul>
-                    </div>
+                    <!-- Add more project items as needed -->
                 </div>
             </div>
         </section>
 
         <section id="social-proof" class="section-padding bg-light">
             <div class="container">
-                <h2>Social Proof</h2>
+                <h2>What People Say</h2>
                 <div class="testimonial-grid">
                     <div class="testimonial-item">
                         <p>"Your Name is an exceptional developer. Their attention to detail, problem-solving skills, and ability to deliver under pressure are truly commendable. A pleasure to work with!"</p>
@@ -99,28 +128,33 @@
                         <p class="client-name">- Client B, Project Manager at Company Y</p>
                     </div>
                 </div>
-                <!-- Optionally add awards or certifications here -->
-                <!-- <div class="awards">
-                    <h3>Awards & Recognitions</h3>
-                    <ul>
-                        <li>Award Name 1 (Year)</li>
-                        <li>Certification Name 1 (Issuer)</li>
-                    </ul>
-                </div> -->
             </div>
         </section>
 
         <section id="contact" class="section-padding">
             <div class="container">
-                <h2>Contact Information</h2>
-                <p>I'm always open to new opportunities and collaborations. Feel free to reach out!</p>
-                <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+                <h2>Get in Touch</h2>
+                <p class="contact-intro">I'm always open to new opportunities, collaborations, and interesting discussions. Feel free to reach out!</p>
+                <div class="contact-info">
+                    <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+                    <p>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a> (Optional)</p>
+                    <p>Location: Your City, Your Country</p>
+                </div>
                 <div class="social-links">
                     <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                     <a href="https://github.com/yourprofile" target="_blank" rel="noopener noreferrer">GitHub</a>
                     <a href="https://twitter.com/yourprofile" target="_blank" rel="noopener noreferrer">Twitter</a>
                     <!-- Add more social links as needed -->
                 </div>
+                <!-- Optional: Add a simple contact form here -->
+                <!--
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+                -->
             </div>
         </section>
     </main>
@@ -130,5 +164,7 @@
             <p>&copy; 2023 Your Name. All rights reserved.</p>
         </div>
     </footer>
+
+    <script src="app.js"></script>
 </body>
 </html>
